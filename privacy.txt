@@ -1,45 +1,83 @@
 Politique de confidentialité — 2 Images 1 Mot
-Dernière mise à jour : 2 novembre 2026
+Dernière mise à jour : 15 décembre 2026
+
 1. Responsable du traitement et contact
+
 L’application 2 Images 1 Mot est éditée par Patrick Wuidji.
 
-Pour toute question concernant cette politique ou pour exercer vos droits, vous pouvez écrire à : patrickwuidji.dev@gmail.com.
+Pour toute question concernant cette politique ou pour exercer vos droits relatifs à vos données personnelles, vous pouvez écrire à : patrickwuidji.dev@gmail.com.
+
 2. Données utilisées par l’application
+
 L’application ne demande pas la création d’un compte et ne demande directement ni nom, ni adresse e-mail, ni numéro de téléphone.
 
 Elle utilise les données suivantes :
-- Données de jeu enregistrées sur votre appareil : progression, pièces virtuelles, niveaux téléchargés en cache et préférence des effets sonores. Ces données restent stockées localement et ne sont pas envoyées par l’application à un profil en ligne.
-- Catalogue de niveaux : lorsque l’appareil est connecté à Internet, l’application peut demander à Firebase/Google de télécharger le catalogue de niveaux. Le service peut recevoir des informations techniques nécessaires à cette requête, telles que l’adresse IP, des informations sur l’application et des journaux techniques.
-- Publicité sur Android : l’application initialise le SDK publicitaire Yodo1 MAS et son dialogue de confidentialité. Selon les réglages, le pays et vos choix, ce SDK ou ses partenaires publicitaires peuvent traiter des identifiants publicitaires ou d’appareil, des informations techniques (modèle, système, langue, version de l’application), des informations réseau comme l’adresse IP, des choix liés à l’âge ou au consentement, ainsi que des interactions avec les publicités si elles sont diffusées. Les formats publicitaires récompensés ne sont pas activés dans la version actuelle.
-L’application ne demande pas l’accès à vos contacts, photos, caméra, microphone ou position précise. La vérification de la connexion Internet sert uniquement au fonctionnement de l’application.
+
+- Données de jeu enregistrées sur votre appareil : progression, pièces virtuelles, niveaux téléchargés en cache et préférences, notamment les effets sonores. Ces données restent stockées localement et ne sont pas envoyées par l’application à un profil utilisateur en ligne.
+- Catalogue de niveaux : lorsque l’appareil est connecté à Internet, l’application peut demander à Firebase / Google de télécharger le catalogue de niveaux. Dans le cadre de ces requêtes, Firebase / Google peut recevoir des informations techniques nécessaires au service, telles que l’adresse IP, des informations relatives à l’application et des journaux techniques.
+- Publicité sur Android et iOS : l’application utilise le SDK publicitaire Yodo1 MAS sur Android et iOS pour gérer l’affichage des publicités. Selon la plateforme, les réglages de l’appareil, le pays et les choix de confidentialité de l’utilisateur, Yodo1 MAS et les partenaires publicitaires ou de médiation éventuellement configurés peuvent traiter des identifiants publicitaires ou d’appareil, des informations techniques (modèle de l’appareil, système d’exploitation, langue et version de l’application), des informations réseau comme l’adresse IP, des informations relatives à l’âge ou au consentement, ainsi que des interactions avec les publicités lorsqu’elles sont diffusées.
+- Sur iOS, l’accès à l’identifiant publicitaire Apple (IDFA) et toute activité constituant un suivi au sens des règles Apple sont soumis aux exigences d’Apple. Lorsque l’application ou ses partenaires effectuent un suivi nécessitant l’autorisation App Tracking Transparency (ATT), cette autorisation est demandée avant le suivi. Le refus de l’autorisation ne doit pas empêcher l’accès aux fonctionnalités essentielles du jeu.
+- Sur Android, l’utilisation des identifiants publicitaires et les traitements publicitaires respectent les paramètres de confidentialité de l’appareil et les choix de l’utilisateur.
+
+Les formats publicitaires récompensés ne sont pas activés dans la version actuelle de l’application.
+
+L’application ne demande pas l’accès à vos contacts, photos, caméra, microphone ou position précise. La vérification de la connexion Internet sert au fonctionnement de l’application et au téléchargement du catalogue de niveaux.
+
 3. Utilisation des données
-Ces données servent à :
+
+Les données et informations techniques décrites ci-dessus servent à :
 - afficher les niveaux et permettre le fonctionnement du jeu ;
 - conserver votre progression et vos préférences sur votre appareil ;
+- télécharger le catalogue des niveaux ;
 - sécuriser et maintenir les services techniques utilisés ;
 - gérer, le cas échéant, l’affichage et la mesure des publicités conformément à vos choix et aux règles applicables.
+
 L’application n’utilise pas la progression locale pour créer un profil utilisateur en ligne.
+
 4. Services tiers
-Le téléchargement du catalogue utilise Firebase / Google. Le SDK publicitaire Yodo1 MAS, ainsi que les partenaires publicitaires ou de médiation éventuellement configurés, peuvent traiter les données techniques nécessaires à leurs services.
 
-Ces prestataires appliquent leurs propres politiques de confidentialité :
-- Confidentialité Firebase et Google
-- Politique de confidentialité Yodo1
-- Publicité et confidentialité Google
-Les données locales du jeu ne sont pas transmises à ces prestataires par l’application.
+Le téléchargement du catalogue utilise Firebase / Google. Le SDK publicitaire Yodo1 MAS est utilisé sur Android et iOS. Yodo1 MAS peut faire appel à des partenaires publicitaires ou de médiation selon la configuration du service.
+
+Ces prestataires peuvent traiter les informations nécessaires à leurs services conformément à leurs propres politiques de confidentialité :
+- Confidentialité de Google : https://policies.google.com/privacy
+- Politique de confidentialité de Yodo1 : https://www.yodo1.com/privacy-policy/
+
+Les données locales du jeu ne sont pas transmises à ces prestataires par l’application. Cette précision ne concerne pas les informations techniques que les services tiers peuvent collecter directement lors de leur fonctionnement, comme indiqué dans la présente politique.
+
 5. Transferts et conservation
-Les données de jeu restent sur votre appareil jusqu’à ce que vous effaciez les données de l’application ou désinstalliez celle-ci. Les données techniques traitées par Firebase, Google, Yodo1 ou leurs partenaires sont conservées conformément à leurs règles et aux réglages de leurs services.
 
-Ces prestataires peuvent traiter des données dans des pays autres que celui où vous vous trouvez, selon l’infrastructure utilisée et les garanties applicables.
+Les données de jeu restent sur votre appareil jusqu’à ce que vous effaciez les données de l’application ou désinstalliez celle-ci.
+
+Les informations techniques traitées par Firebase / Google, Yodo1 MAS ou leurs partenaires sont conservées conformément à leurs propres politiques et aux paramètres de leurs services.
+
+Ces prestataires peuvent traiter certaines données dans des pays autres que celui où vous vous trouvez, selon leur infrastructure et les garanties applicables en matière de protection des données.
+
 6. Vos droits et vos choix
-Selon les règles applicables dans votre pays, vous pouvez demander l’accès à vos données personnelles, leur rectification ou leur suppression, ou vous opposer à certains traitements. Pour faire une demande, écrivez à patrickwuidji.dev@gmail.com.
 
-Vous pouvez supprimer les données de jeu enregistrées localement en effaçant les données de l’application dans les réglages de votre appareil ou en désinstallant l’application. Vous pouvez aussi gérer ou réinitialiser l’identifiant publicitaire dans les réglages de confidentialité de votre appareil. Les choix proposés par le dialogue de confidentialité Yodo1 s’appliquent au traitement publicitaire concerné.
+Selon la réglementation applicable, notamment le Règlement général sur la protection des données (RGPD) pour les personnes concernées, vous pouvez demander l’accès à vos données personnelles, leur rectification ou leur effacement, la limitation de certains traitements ou vous opposer à certains traitements.
 
-Si vous résidez en France, vous pouvez également adresser une réclamation à la CNIL.
+Pour exercer vos droits ou poser une question, écrivez à : patrickwuidji.dev@gmail.com.
+
+Vous pouvez :
+- supprimer les données de jeu enregistrées localement en effaçant les données de l’application dans les réglages de votre appareil ou en désinstallant l’application ;
+- gérer ou réinitialiser l’identifiant publicitaire dans les réglages de confidentialité de votre appareil, lorsque cette option est disponible ;
+- gérer vos choix concernant les publicités et le consentement au moyen des réglages ou des dialogues de confidentialité proposés par les services concernés ;
+- sur iPhone ou iPad, consulter et modifier les autorisations de suivi dans Réglages > Confidentialité et sécurité > Suivi.
+
+Si vous résidez en France, vous pouvez également adresser une réclamation à la CNIL : https://www.cnil.fr/.
+
 7. Enfants
-L’application ne demande pas aux joueurs de créer un compte ni de saisir directement des informations personnelles. Le SDK publicitaire Android peut présenter un dialogue concernant l’âge et les choix de confidentialité. Les parents ou tuteurs peuvent écrire à patrickwuidji.dev@gmail.com pour poser une question ou signaler une préoccupation relative aux données d’un enfant.
+
+L’application ne demande pas aux joueurs de créer un compte ni de saisir directement des informations personnelles.
+
+Les services publicitaires utilisés peuvent appliquer des paramètres spécifiques concernant l’âge, les publicités et le consentement, conformément aux réglementations applicables et aux règles des plateformes Android et iOS.
+
+Les parents ou tuteurs peuvent écrire à patrickwuidji.dev@gmail.com pour poser une question ou signaler une préoccupation relative aux données personnelles d’un enfant.
+
 8. Sécurité
-Nous prenons des mesures raisonnables pour protéger les informations utilisées par l’application. Les échanges avec les services en ligne dépendent des mesures de sécurité de ces services et de la connexion utilisée. Aucune méthode de transmission ou de stockage ne peut garantir une sécurité absolue.
+
+Nous prenons des mesures raisonnables pour protéger les informations utilisées par l’application. Les échanges avec les services en ligne dépendent notamment des mesures de sécurité mises en place par ces services et de la connexion utilisée. Aucune méthode de transmission ou de stockage ne peut garantir une sécurité absolue.
+
 9. Modifications de cette politique
-Cette politique pourra être mise à jour si l’application, ses services ou les règles applicables évoluent. La date de dernière mise à jour sera indiquée en haut de cette page.
+
+Cette politique pourra être mise à jour si l’application, ses fonctionnalités, ses services tiers ou les règles applicables évoluent. La date de dernière mise à jour sera indiquée en haut de cette page.
